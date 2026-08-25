@@ -7,8 +7,9 @@ local generate_pasto = function()
 end
 
 local generate_flowers = function()
+    local aux
     local number = math.random(16,99)
-    
+
     if number == 99 then
         aux = "beautiflowers:azalea"
     else
